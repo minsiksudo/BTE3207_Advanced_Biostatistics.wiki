@@ -1,0 +1,1 @@
+Attendance, assignments, etc., are going to be managed at [I-Class](https://learn.inha.ac.kr/)
