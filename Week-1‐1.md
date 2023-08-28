@@ -1,1 +1,0 @@
-In week 1, at the first lecture, I will cover the brief agenda of this lecture, course objectives, useful secondary materials, and introductory lecture about `Types of data`. 
