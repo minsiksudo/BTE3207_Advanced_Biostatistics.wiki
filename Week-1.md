@@ -1,7 +1,10 @@
+## Week 1-1
+
 In week 1, at the first lecture, I will cover the brief agenda of this lecture, course objectives, useful secondary materials, and introductory lecture about `Types of data`. 
 
 [Lecture material (Week 1-1)](https://www.dropbox.com/scl/fi/ax93sj2fk4obgb9thgnba/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week1_1.pptx?rlkey=fagrsllmuu4v3bwbhgyjwkzdo&dl=0)
 
+## Week 1-2
 
 In the second lecture of week 1 (week 1-2), we will review data types, then move on to the most important thing to remember in statistics, the difference between population and samples.
 
