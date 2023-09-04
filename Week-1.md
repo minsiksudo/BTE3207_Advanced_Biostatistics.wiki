@@ -10,6 +10,8 @@ In the second lecture of week 1 (week 1-2), we will review data types, then move
 
 [Lecture material (Week 1-2)](https://www.dropbox.com/scl/fi/p39jsguxp3ygpgw2hfasz/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week1_2.pptx?rlkey=yliezhq84crnp9gsdmm63nsvc&dl=0)
 
+### Markdown script for week 1-2
+
 The code used in week 1-2 has been uploaded on rpubs page as an HTML markdown [here](https://rpubs.com/minsiksudo/BTE3207_Week1_2).
 
 
