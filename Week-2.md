@@ -4,3 +4,5 @@ Week 2-1:
 
 The lecture material is uploaded at [this dropbox link](https://www.dropbox.com/scl/fi/l7k3plynu5vw7mfimqnns/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week2_1.pptx?rlkey=jvlz20e8rf5jmzoxouiaiz2l7&dl=0)
 
+
+A markdown HTML file generated for week 2-1 is updated at [this Rpubs link](https://rpubs.com/minsiksudo/BTE3207_Week2_1). In this document, basic functions for summary statistics such as `summary()` and data visualization methods were covered (`hist()`, `boxplot()`)
