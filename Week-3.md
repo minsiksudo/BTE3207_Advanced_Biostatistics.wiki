@@ -16,7 +16,7 @@ In the second lecture of week 3, we will learn what are odds, odds ratio, and ho
 
 ### Lecture material
 
-The lecture material will be uploaded soon.
+[Lecture material for week 3-2](https://www.dropbox.com/scl/fi/qn2rnnxd6d6m3ste9a2br/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week3_2.pptx?rlkey=n82tw3f5uqit6uclymnai5xqt&dl=0) contains odds and odds ratio. 
 
 
 
