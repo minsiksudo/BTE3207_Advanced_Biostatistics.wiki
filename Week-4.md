@@ -16,7 +16,7 @@ You can review [Markdown file](https://rpubs.com/minsiksudo/BTE3207_Week4_1) tha
 
 ### Agenda
 
-In the second lecture of week 3, we will learn what is the *normal distribution* and the property of it.
+In the second lecture of week 4, we will learn what is the *normal distribution* and the property of it.
 
 ### Lecture material
 
