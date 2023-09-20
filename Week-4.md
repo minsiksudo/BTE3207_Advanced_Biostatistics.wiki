@@ -16,11 +16,11 @@ You can review [Markdown file](https://rpubs.com/minsiksudo/BTE3207_Week4_1) tha
 
 ### Agenda
 
-In the second lecture of week 4, we will learn what is the *normal distribution* and the property of it.
+In the second lecture of week 4, we will learn what is the *normal distribution* and the properties of it.
 
 ### Lecture material
 
-Lecture material will be uploaded 1 day before the lecture.
+Download [lecture material](https://www.dropbox.com/scl/fi/pxqidwdybaq3k3vab8kb1/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week4_2.pptx?rlkey=17sxiz8vwj5lw1muth62311au&dl=0) to get to know more about the normal distribution
 
 
 
