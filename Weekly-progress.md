@@ -24,3 +24,138 @@ The code used in week 1-2 has been uploaded on a rpubs page as an HTML markdown 
 
 
 
+## Week 2-1
+
+### Agenda
+
+This week, we will review the types of study designs (RCT, observational study and case-control study) and their properties, things to be considered when analyzing the outcome of those studies.
+
+### Lecture material
+
+The lecture material is uploaded at [this Dropbox link](https://www.dropbox.com/scl/fi/l7k3plynu5vw7mfimqnns/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week2_1.pptx?rlkey=jvlz20e8rf5jmzoxouiaiz2l7&dl=0)
+
+### Markdown script
+
+A markdown HTML file generated for week 2-1 is updated at [this Rpubs link](https://rpubs.com/minsiksudo/BTE3207_Week2_1). In this document, basic functions for summary statistics such as `summary()` and data visualization methods were covered (`hist()`, `boxplot()`)
+
+
+## Week 2-1
+
+### Agenda
+
+We are going to have a lab time! Bring your computers, and we will install R & RStudio & some useful packages.
+
+### Lecture material
+
+The lecture material is uploaded at [here](https://www.dropbox.com/scl/fi/gc7rs5mcpsdlupz6sie81/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week2_2.pptx?rlkey=qdez1bn72nsvrardewdp1pk8z&dl=0), most of these slides are having 1 link per page though.
+
+
+### Markdown script
+
+[Rpubs link for week 2-2](https://rpubs.com/minsiksudo/BTE3207_Week2_1) is updated, and it is dealing with `install.packages()`, `library()`, `tidyverse::`, `mutate()`, and `summarise()`,
+
+
+
+## Week 3-1
+
+### Agenda
+
+This week, I will cover what are risk, risk difference, relative risk and how they are different. 
+
+### Lecture material
+
+[Lecture material (Week 3-1)](https://www.dropbox.com/scl/fi/2rgrvy7ywiixk1fwrzlq1/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week3_1.pptx?rlkey=7hol5bwoniq0sntrtvrelk7ud&dl=0)
+
+## Week 3-2
+
+### Agenda
+
+In the second lecture of week 3, we will learn what are odds, odds ratio, and how to use them for statistical testings..
+
+### Lecture material
+
+[Lecture material for week 3-2](https://www.dropbox.com/scl/fi/qn2rnnxd6d6m3ste9a2br/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week3_2.pptx?rlkey=n82tw3f5uqit6uclymnai5xqt&dl=0) contains odds and odds ratio. 
+
+
+
+
+## Week 4-1
+
+### Agenda
+
+This lecture covers sampling variation, sampling distribution and CLT. 
+
+### Lecture material
+
+Check out [Lecture slides](https://www.dropbox.com/scl/fi/mk7d8wlfcq91xj6f1lqxk/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week4_1.pptx?rlkey=0vlaa554s0f216nqvevgfowr1&dl=0)
+
+### Markdown file
+
+You can review [Markdown file](https://rpubs.com/minsiksudo/BTE3207_Week4_1) that includes how to generate figures I used for the lecture slides, and some detailed descriptions about sampling distribution, sampling variance, and CLT.
+
+## Week 4-2
+
+### Agenda
+
+In the second lecture of week 4, we will learn what is the *normal distribution* and the properties of it.
+
+### Lecture material
+
+Download [lecture material](https://www.dropbox.com/scl/fi/pxqidwdybaq3k3vab8kb1/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week4_2.pptx?rlkey=17sxiz8vwj5lw1muth62311au&dl=0) to get to know more about the normal distribution
+
+### HTML markdown
+
+You can also review the normal distribution and z-score and see how the figures in the .pptx file were generated from [here](https://rpubs.com/minsiksudo/BTE3207_Week4_2)
+
+
+
+## Week 5-1
+
+### Agenda
+
+This lecture will cover confidence intervals, the basics of statistical testing, and t-distribution
+
+### Lecture material
+
+Click [this link](https://www.dropbox.com/scl/fi/rvpzlgn9jp988ybjhae35/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week5_1.pptx?rlkey=zb2xennlovyprwk4tifo8r9tr&dl=0) to view the .pptx file
+
+### Markdown file
+
+You can review how the figures were generated for the presentation material at [here](https://rpubs.com/minsiksudo/BTE3207_Week5_1)
+
+## Week 5-2
+
+### There is no lecture due to Korean Thanksgiving (as date of Sep 28, 2023).
+
+# Week 6-2
+
+## Hypothesis testing - _t_-test
+
+
+[Week 6-1](https://www.dropbox.com/scl/fi/05xfsif3xc7o1de00024h/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week6_1.pptx?rlkey=0rkwf3ky5hnvn0xx59d8vfigt&dl=0) lecture contains basics of Student's _t_-test
+
+
+# Week 6-2
+
+## Hypothesis testing for binary variables
+
+[ Week 6-2](https://www.dropbox.com/scl/fi/jtfn65auwt4qsc7iraq3e/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week6_2.pptx?rlkey=ec5eazvxhjyr49priyld45i0y&dl=0) lecture contains methods related to testing binary variables
+
+# Week 7-1
+
+## Lecture material
+
+The lecture material of [week 7-1](https://www.dropbox.com/scl/fi/oalr98nfralg026kedpwj/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week7_1.pptx?rlkey=awt1f6ev1rrggqyljyq7yo3aw&dl=0) deals with how to program statistical tests.
+
+## Markdown
+
+The related markdown file can be found at [here](https://rpubs.com/minsiksudo/BTE3207_Week7_1).
+
+
+# Week 7-2
+
+One week 7-2, we review the things that we learned during the half semester and solve example problem sets together. [Week 7-2 lecture material](https://www.dropbox.com/scl/fi/s1pc3wcvnux1guxfz6j7q/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week7_2_without_solution.pptx?rlkey=p7qlorp9k7dyguug4l0uo1uxl&dl=0)
+
+We have only one lecture on week 9. 
+
+[This lecture](https://www.dropbox.com/scl/fi/vlk4yv0cxn04s4obwwnsl/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week9_1.pptx?rlkey=hasiikpdvp6w8y5sw3fcok2t3&dl=0) will cover the univariate linear regression and its meaning with binary, categorical, and continuous variable.
