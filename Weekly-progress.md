@@ -1,3 +1,5 @@
+# Week 1
+
 ## Week 1-1
 
 ### Agenda
@@ -23,6 +25,7 @@ In the second lecture of week 1 (week 1-2), we will review data types, then move
 The code used in week 1-2 has been uploaded on a rpubs page as an HTML markdown [here](https://rpubs.com/minsiksudo/BTE3207_Week1_2).
 
 
+# Week 2
 
 ## Week 2-1
 
@@ -54,7 +57,7 @@ The lecture material is uploaded at [here](https://www.dropbox.com/scl/fi/gc7rs5
 
 [Rpubs link for week 2-2](https://rpubs.com/minsiksudo/BTE3207_Week2_1) is updated, and it is dealing with `install.packages()`, `library()`, `tidyverse::`, `mutate()`, and `summarise()`,
 
-
+# Week 3
 
 ## Week 3-1
 
@@ -77,7 +80,7 @@ In the second lecture of week 3, we will learn what are odds, odds ratio, and ho
 [Lecture material for week 3-2](https://www.dropbox.com/scl/fi/qn2rnnxd6d6m3ste9a2br/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week3_2.pptx?rlkey=n82tw3f5uqit6uclymnai5xqt&dl=0) contains odds and odds ratio. 
 
 
-
+# Week 4
 
 ## Week 4-1
 
@@ -107,7 +110,7 @@ Download [lecture material](https://www.dropbox.com/scl/fi/pxqidwdybaq3k3vab8kb1
 
 You can also review the normal distribution and z-score and see how the figures in the .pptx file were generated from [here](https://rpubs.com/minsiksudo/BTE3207_Week4_2)
 
-
+# Week 5
 
 ## Week 5-1
 
@@ -127,35 +130,71 @@ You can review how the figures were generated for the presentation material at [
 
 ### There is no lecture due to Korean Thanksgiving (as date of Sep 28, 2023).
 
-# Week 6-2
+# Week 6
 
-## Hypothesis testing - _t_-test
+## Week 6-1
+
+### Hypothesis testing - _t_-test
 
 
 [Week 6-1](https://www.dropbox.com/scl/fi/05xfsif3xc7o1de00024h/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week6_1.pptx?rlkey=0rkwf3ky5hnvn0xx59d8vfigt&dl=0) lecture contains basics of Student's _t_-test
 
 
-# Week 6-2
+## Week 6-2
 
-## Hypothesis testing for binary variables
+### Hypothesis testing for binary variables
 
 [ Week 6-2](https://www.dropbox.com/scl/fi/jtfn65auwt4qsc7iraq3e/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week6_2.pptx?rlkey=ec5eazvxhjyr49priyld45i0y&dl=0) lecture contains methods related to testing binary variables
 
-# Week 7-1
+# Week 7
 
-## Lecture material
+## Week 7-1
+
+### Lecture material
 
 The lecture material of [week 7-1](https://www.dropbox.com/scl/fi/oalr98nfralg026kedpwj/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week7_1.pptx?rlkey=awt1f6ev1rrggqyljyq7yo3aw&dl=0) deals with how to program statistical tests.
 
-## Markdown
+### Markdown
 
 The related markdown file can be found at [here](https://rpubs.com/minsiksudo/BTE3207_Week7_1).
 
 
-# Week 7-2
+## Week 7-2
 
 One week 7-2, we review the things that we learned during the half semester and solve example problem sets together. [Week 7-2 lecture material](https://www.dropbox.com/scl/fi/s1pc3wcvnux1guxfz6j7q/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week7_2_without_solution.pptx?rlkey=p7qlorp9k7dyguug4l0uo1uxl&dl=0)
+
+# Week 8
+
+Mid-term
+
+# Week 9
 
 We have only one lecture on week 9. 
 
 [This lecture](https://www.dropbox.com/scl/fi/vlk4yv0cxn04s4obwwnsl/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week9_1.pptx?rlkey=hasiikpdvp6w8y5sw3fcok2t3&dl=0) will cover the univariate linear regression and its meaning with binary, categorical, and continuous variable.
+
+
+
+# Week 10
+
+## Week 10-1
+
+[This lecture](https://www.dropbox.com/scl/fi/asar3kh7fslsn4wfshx9b/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week10_1.pptx?rlkey=m5g8kcu9ewy56jwmlvmcjy49h&dl=0) will cover statistics behind linear model - R<sup>2</sup> and correlation coefficients.
+
+Please note [markdown file](https://www.dropbox.com/scl/fi/asar3kh7fslsn4wfshx9b/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week10_1.pptx?rlkey=m5g8kcu9ewy56jwmlvmcjy49h&dl=0) as well
+
+## Week 10-2
+
+[This lecture](https://www.dropbox.com/scl/fi/qx66g1da46qmbpnwmwa3t/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week10_2.pptx?rlkey=y3ue6uo8elrkwkdto4g543gud&dl=0) will cover multiple linear regression
+
+# Week 11
+
+## Week 11-1
+
+[This lecture](https://www.dropbox.com/scl/fi/29uwuskbmpcqgqtytoix8/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week11_1.pptx?rlkey=36u6e7lpdsikzw5mqp2a86y47&dl=0) covers confounders and interactions (effect modification)
+
+## Week 11-2
+
+[This lecture](https://www.dropbox.com/scl/fi/dvbmngd5k1hg4vquu79dp/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week11_2.pptx?rlkey=6s9tc9xquzjho2erquspvevae&dl=0) covers mediation analysis, their applications in R, and introduction to random effects
+Markdown file is uploaded at [here](https://rpubs.com/minsiksudo/BTE3207_Week11_2).
+
