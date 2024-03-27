@@ -198,3 +198,45 @@ Please note [markdown file](https://www.dropbox.com/scl/fi/asar3kh7fslsn4wfshx9b
 [This lecture](https://www.dropbox.com/scl/fi/dvbmngd5k1hg4vquu79dp/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week11_2.pptx?rlkey=6s9tc9xquzjho2erquspvevae&dl=0) covers mediation analysis, their applications in R, and introduction to random effects
 Markdown file is uploaded at [here](https://rpubs.com/minsiksudo/BTE3207_Week11_2).
 
+
+# Week 12
+
+## Week 12-1
+
+[This lecture](https://www.dropbox.com/scl/fi/0nqhnqvlczjbmerhcsu8a/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week12_1.pptx?rlkey=j9ds1o2wm34qujud9yc144dq2&dl=0) covers multi-level analysis (with nested random effects)
+Markdown file is uploaded at [here](https://rpubs.com/minsiksudo/BTE3207_Week12_1).
+
+
+## Week 12-2
+
+[This lecture](https://www.dropbox.com/scl/fi/g0oyghkqaly2owkq3xilo/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week12_2.pptx?rlkey=vaw25aok8phw1oi0etnaleey2&dl=0) covers analysis of variance (ANOVA) and permutational anova (PERMANOVA)
+Markdown file is uploaded at [here](https://rpubs.com/minsiksudo/BTE3207_Week12_2).
+
+
+# Week 13
+
+## Week 13-1
+
+[This lecture](https://rpubs.com/minsiksudo/BTE3207_Week13_1) is practice course, to learn how to conduct ANOVA, interaction modeling and multilevel modeling.
+
+## Week 13-2
+
+[This lecture](https://www.dropbox.com/scl/fi/f622rzy0qclya6vbag6om/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week13_2.pptx?rlkey=e5ilul5n1i9xuagua9ugcutun&dl=0) covers analysis of variance (ANOVA) and permutational anova (PERMANOVA)
+Markdown file is uploaded at [here](https://rpubs.com/minsiksudo/BTE3207_Week13_2).
+
+
+
+# Week 14
+
+## Week 14-1
+
+[This lecture](https://www.dropbox.com/scl/fi/3g4qhxi4pb191zuesszjy/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week14_1.pptx?rlkey=oijmre1kbf3o6hb7nlmme7ykx&dl=0) covers logistic regression.
+
+## Week 14-2
+
+*Censored* [This lecture]() showed examples for finals and how to solve them.
+
+
+
+
+
