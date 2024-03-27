@@ -234,7 +234,7 @@ Markdown file is uploaded at [here](https://rpubs.com/minsiksudo/BTE3207_Week13_
 
 ## Week 14-2
 
-*Censored* [This lecture]() showed examples for finals and how to solve them.
+**Censored** [This lecture]() showed examples for finals and how to solve them. This item is censored 
 
 
 
