@@ -1,3 +1,5 @@
+* As of December 21, 2024, the lecture materials have been updated. 
+
 # Week 1
 
 ## Week 1-1
@@ -22,7 +24,7 @@ In the second lecture of week 1 (week 1-2), we will review data types, then move
 
 ### Markdown script for week 1-2
 
-The code used in week 1-2 has been uploaded on a rpubs page as an HTML markdown [here](https://rpubs.com/minsiksudo/BTE3207_Week1_2).
+The code used in week 1-2 has been uploaded on a rpubs page as an HTML markdown [here (https://rpubs.com/minsiksudo/BTE3207_2024_Week1_2).
 
 
 # Week 2
@@ -39,7 +41,7 @@ The lecture material is uploaded at [this Dropbox link](https://www.dropbox.com/
 
 ### Markdown script
 
-A markdown HTML file generated for week 2-1 is updated at [this Rpubs link](https://rpubs.com/minsiksudo/BTE3207_Week2_1). In this document, basic functions for summary statistics such as `summary()` and data visualization methods were covered (`hist()`, `boxplot()`)
+A markdown HTML file generated for week 2-1 is updated at [this Rpubs link](https://rpubs.com/minsiksudo/BTE3207_2024_Week1_2). In this document, basic functions for summary statistics such as `summary()` and data visualization methods were covered (`hist()`, `boxplot()`)
 
 
 ## Week 2-1
@@ -73,6 +75,8 @@ We had another lab time, and learned how to visualize data efficiently.
 
 [Lecture material (Week 3-1)](https://www.dropbox.com/scl/fi/zq5om8blnlqgvunxvu1ql/LEC_BTE3207_2024F_MGK_Advanced-Bio-statistics_week3_1.pptx?rlkey=32kdbzm7ojkioci87k9huw3ez&st=075khh3l&dl=0)
 
+[BTE3207_2024_Week3_1](https://rpubs.com/minsiksudo/BTE3207_2024_Week3_1)
+
 ## Week 3-2
 
 ### Agenda
@@ -82,6 +86,7 @@ In the second lecture of week 3, we will learn what are odds, odds ratio, and ho
 ### Lecture material
 
 [Lecture material for week 3-2](https://www.dropbox.com/scl/fi/s0xost47q8s1d3yn9x9zv/LEC_BTE3207_2024F_MGK_Advanced-Bio-statistics_week3_2.pptx?rlkey=pbd3q4as3cudp5nc8jy56rdrg&st=7zevh0bk&dl=0) contains odds and odds ratio. 
+[Markdown for week 3-2](https://rpubs.com/minsiksudo/BTE3207_2024_Week3_2) deals how to manipulate data in R, and was given as reading material, 
 
 
 # Week 4
@@ -98,7 +103,7 @@ Check out [Lecture slides](https://www.dropbox.com/scl/fi/0t89l2qd4fz8d3ihhfs38/
 
 ### Markdown file
 
-You can review [Markdown file](https://rpubs.com/minsiksudo/BTE3207_Week4_1) that includes how to generate figures I used for the lecture slides, and some detailed descriptions about sampling distribution, sampling variance, and CLT.
+You can review [BTE3207_2024_Week4_1](https://rpubs.com/minsiksudo/BTE3207_2024_Week4_1) that includes how to generate figures I used for the lecture slides, and some detailed descriptions about sampling distribution, sampling variance, and CLT.
 
 ## Week 4-2
 
@@ -112,7 +117,7 @@ Download [lecture material](https://www.dropbox.com/scl/fi/0z54oc3m79r5hxt4uh8pm
 
 ### HTML markdown
 
-You can also review the normal distribution and z-score and see how the figures in the .pptx file were generated from [here](https://rpubs.com/minsiksudo/BTE3207_Week4_2)
+You can also review the normal distribution and z-score and see how the figures in the .pptx file were generated from [BTE3207_2024_Week4_2](https://rpubs.com/minsiksudo/BTE3207_2024_Week4_2)
 
 # Week 5
 
@@ -128,7 +133,7 @@ Click [this link](https://www.dropbox.com/scl/fi/8datevzucvb9r2l15x9lk/LEC_BTE32
 
 ### Markdown file
 
-You can review how the figures were generated for the presentation material at [here](https://rpubs.com/minsiksudo/BTE3207_Week5_1)
+You can review how the figures were generated for the presentation material at [BTE3207_2024_Week5_1](https://rpubs.com/minsiksudo/BTE3207_2024_Week5_1)
 
 ## Week 5-2
 
@@ -162,7 +167,7 @@ The lecture material of [week 7-1](https://www.dropbox.com/scl/fi/xuog227zi0rshn
 
 ### Markdown
 
-The related markdown file can be found at [here](https://rpubs.com/minsiksudo/BTE3207_Week7_1).
+The related markdown file can be found at [here](https://rpubs.com/minsiksudo/BTE3207_2024_Week7_1).
 
 
 ## Week 7-2
@@ -180,14 +185,13 @@ We have only one lecture on week 9.
 [This lecture](https://www.dropbox.com/scl/fi/0k8xnqbhl81kgdysa44hs/LEC_BTE3207_2024F_MGK_Advanced-Bio-statistics_week9_1.pptx?rlkey=s3wdzkborxvx96gikeljtarcm&st=txhg9nus&dl=0) will cover the univariate linear regression and its meaning with binary, categorical, and continuous variable. On the other lecture solutions for the midterm exam were provided and students claimed their marks.
 
 
-
 # Week 10
 
 ## Week 10-1
 
 [This lecture](https://www.dropbox.com/scl/fi/l0oov76ayjann6l6dopp1/LEC_BTE3207_2024F_MGK_Advanced-Bio-statistics_week10_1.pptx?rlkey=8xl40r6d5708kusjqo1w8lp7g&st=aka9k61g&dl=0) will cover statistics behind linear model - R<sup>2</sup> and correlation coefficients.
 
-Please note [markdown file](https://www.dropbox.com/scl/fi/asar3kh7fslsn4wfshx9b/LEC_BTE3207_2023F_MGK_Advanced-Bio-statistics_week10_1.pptx?rlkey=m5g8kcu9ewy56jwmlvmcjy49h&dl=0) as well
+Please note [markdown file](https://rpubs.com/minsiksudo/BTE3207_2024_Week10_1) as well
 
 ## Week 10-2
 
@@ -210,7 +214,7 @@ Markdown file is uploaded at [here](https://rpubs.com/minsiksudo/BTE3207_Week11_
 ## Week 12-1
 
 [This lecture](https://www.dropbox.com/scl/fi/s1bofrdh4mmuu0ae9i8jq/LEC_BTE3207_2024F_MGK_Advanced-Bio-statistics_week12_1.pptx?rlkey=gtd2m3w5t50wtrfksn7vixkau&st=1jddphd5&dl=0) covers multi-level analysis (with nested random effects)
-Markdown file is uploaded at [here](https://rpubs.com/minsiksudo/BTE3207_Week12_1).
+Markdown file is uploaded at [here](https://rpubs.com/minsiksudo/BTE3207_2024_Week12_1).
 
 
 ## Week 12-2
@@ -224,13 +228,13 @@ Markdown file is uploaded at [here](https://rpubs.com/minsiksudo/BTE3207_Week12_
 ## Week 13-1
 
 [This lecture on week 13-1] (https://www.dropbox.com/scl/fi/dc9x1x0xyktkns32el88z/LEC_BTE3207_2024F_MGK_Advanced-Bio-statistics_week13_1.pptx?rlkey=wzynpyhffpe670mng629f5iud&st=1q2i8tey&dl=0)covers tools that they can be used for optimization of parameters using linear and quadratic models (Plackett-Burman Design and Response surface method). 
-(https://rpubs.com/minsiksudo/BTE3207_Week13_1) is practice course, to learn how to conduct ANOVA, interaction modeling and multilevel modeling.
+(https://rpubs.com/minsiksudo/BTE3207_2024_Week13_1) is practice course, to learn how to conduct ANOVA, interaction modeling and multilevel modeling.
 analysis of variance (ANOVA) and permutational anova (PERMANOVA)
 
 ## Week 13-2
 
 [This lecture](https://www.dropbox.com/scl/fi/dp64cccwrscpufsev0c5p/LEC_BTE3207_2024F_MGK_Advanced-Bio-statistics_week13_2.pptx?rlkey=sgnmni22knnek1fshwnjfmeuh&st=rgq78vow&dl=0) 
-Markdown file is uploaded at [here](https://rpubs.com/minsiksudo/BTE3207_Week13_2).
+Markdown file is uploaded at [here](https://rpubs.com/minsiksudo/BTE3207_2024_Week_13_2).
 
 
 
@@ -238,7 +242,7 @@ Markdown file is uploaded at [here](https://rpubs.com/minsiksudo/BTE3207_Week13_
 
 ## Week 14-1
 
-[This lecture](https://www.dropbox.com/scl/fi/es1u4huptpvuu3kxkhq9w/LEC_BTE3207_2024F_MGK_Advanced-Bio-statistics_week14_1.pptx?rlkey=x47yvu0ggru2aoboxv2ahfcck&st=507v1uq5&dl=0) covers logistic regression, binomial distributions, predictions and basic concepts of machine learning (sPLS model and random forest model)
+[This lecture](https://www.dropbox.com/scl/fi/es1u4huptpvuu3kxkhq9w/LEC_BTE3207_2024F_MGK_Advanced-Bio-statistics_week14_1.pptx?rlkey=x47yvu0ggru2aoboxv2ahfcck&st=507v1uq5&dl=0) covers logistic regression, binomial distributions, predictions and basic concepts of machine learning (sPLS model and random forest model).
 
 ## Week 14-2
 
